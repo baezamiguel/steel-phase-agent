@@ -1,4 +1,4 @@
-# Can a research agent design a better steel segmentation model, and at what cost?
+# AI Agents vs. Humans in DP800 Steel Segmentation
 
 Microscopy Hackathon 3, Challenge 1.21 (Agent-Guided Model Design and Optimization for Phase Segmentation in Multiphase Steels).
 
