@@ -1,0 +1,133 @@
+{
+ "source": "Valency MCP semantic search, 2026-12-16; findings paraphrased from abstracts (L1 also from the paper text)",
+ "cards": [
+  {
+   "id": "L1",
+   "title": "Automated Segmentation of Large Image Datasets using AI for Microstructure Characterisation, Damage Analysis and High-Throughput Modelling Input",
+   "authors": "Medghalchi et al.",
+   "paper_id": "2401.01147",
+   "url": "https://arxiv.org/abs/2401.01147",
+   "finding": "Source paper of this dataset. nnU-Net (a U-Net with CE + Dice loss, 512 px patches) segments martensite, ferrite and damage in DP800 SEM images; simple thresholding is not applicable. Minute martensite islands and polishing remnants were left unlabelled, and bright polishing particles were segmented as martensite, so some label noise is expected."
+  },
+  {
+   "id": "L2",
+   "title": "A deep learning approach for complex microstructure inference",
+   "authors": "Durmaz et al.",
+   "paper_id": "34725339",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34725339/",
+   "finding": "U-Nets trained on 30-50 steel micrographs reached 90% accuracy on lath-bainite, rivaling experts. Studies the effect of image context, pre-training on out-of-domain data and augmentation."
+  },
+  {
+   "id": "L3",
+   "title": "Data-efficient U-Net for Segmentation of Carbide Microstructures in SEM Images of Steel Alloys",
+   "authors": "Gercek et al.",
+   "paper_id": "2511.11485",
+   "url": "https://arxiv.org/abs/2511.11485",
+   "finding": "A U-Net trained on only 10 annotated SEM images reached Dice 0.98 for carbides in steel, against 0.85 for classical image analysis. Grey-value overlap makes thresholding ineffective."
+  },
+  {
+   "id": "L4",
+   "title": "Transfer Learning for Microstructure Segmentation with CS-UNet",
+   "authors": "Alrfou et al.",
+   "paper_id": "2308.13917",
+   "url": "https://arxiv.org/abs/2308.13917",
+   "finding": "Pre-training helps microstructure segmentation, most clearly for images taken under different conditions. Combining Transformer and CNN encoders beat pre-trained CNN encoders alone."
+  },
+  {
+   "id": "L5",
+   "title": "Context Determines Optimal Architecture in Materials Segmentation",
+   "authors": "Lu et al.",
+   "paper_id": "2602.04154",
+   "url": "https://arxiv.org/abs/2602.04154",
+   "finding": "Six encoder-decoder combinations on seven materials datasets: U-Net is best for high-contrast 2D imaging, DeepLabv3+ for the hardest cases."
+  },
+  {
+   "id": "L6",
+   "title": "nnU-Net Revisited: A Call for Rigorous Validation in 3D Medical Image Segmentation",
+   "authors": "Isensee et al.",
+   "paper_id": "2404.09556",
+   "url": "https://arxiv.org/abs/2404.09556",
+   "finding": "Many claims of new architectures beating U-Net disappear with adequate baselines. Well-configured CNN U-Nets (including ResNet encoders) remain state of the art."
+  },
+  {
+   "id": "L7",
+   "title": "Benchmarking of Deep Architectures for Segmentation of Medical Images",
+   "authors": "Gut et al.",
+   "paper_id": "35666795",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35666795/",
+   "finding": "Under identical training conditions, five U-Net variants did not improve on the basic U-Net while costing more resources."
+  },
+  {
+   "id": "L8",
+   "title": "Loss odyssey in medical image segmentation",
+   "authors": "Ma et al.",
+   "paper_id": "33813286",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33813286/",
+   "finding": "Comparison of 20 losses: none wins everywhere, but compound losses (Dice with TopK, focal, Hausdorff or boundary loss) are the most robust."
+  },
+  {
+   "id": "L9",
+   "title": "Boundary loss for highly unbalanced segmentation",
+   "authors": "Kervadec et al.",
+   "paper_id": "1812.07032",
+   "url": "https://arxiv.org/abs/1812.07032",
+   "finding": "A distance-based loss on contours complements regional losses and can improve performance and stability when classes are highly unbalanced."
+  },
+  {
+   "id": "L10",
+   "title": "Optimization with soft Dice can lead to a volumetric bias",
+   "authors": "Bertels et al.",
+   "paper_id": "1911.02278",
+   "url": "https://arxiv.org/abs/1911.02278",
+   "finding": "Training with soft Dice improves Dice scores but can bias the measured volume when labels are inherently uncertain. Relevant because the quantity of interest here is the phase fraction."
+  },
+  {
+   "id": "L11",
+   "title": "Do we really need dice? The hidden region-size biases of segmentation losses",
+   "authors": "Liu et al.",
+   "paper_id": "37918314",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37918314/",
+   "finding": "CE implicitly favours the true region proportions; Dice is biased towards very unbalanced solutions. Adding an explicit L1 or KL region-size term to CE controls the bias (here: fraction_penalty)."
+  },
+  {
+   "id": "L12",
+   "title": "On the relationship between calibrated predictors and unbiased volume estimation",
+   "authors": "Popordanoska et al.",
+   "paper_id": "2112.12560",
+   "url": "https://arxiv.org/abs/2112.12560",
+   "finding": "If a predictor is calibrated per image, the mean of its probabilities gives an unbiased volume, without thresholding."
+  },
+  {
+   "id": "L13",
+   "title": "Random effects during training: Implications for deep learning-based medical image segmentation",
+   "authors": "Akesson et al.",
+   "paper_id": "39096609",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39096609/",
+   "finding": "Fifty seeds of the same nnU-Net: the best seed was significantly better than up to 76% of the others under hold-out validation. Small differences between single runs are not evidence of a better method."
+  },
+  {
+   "id": "L14",
+   "title": "Large Language Model Agent for Hyper-Parameter Optimization (AgentHPO)",
+   "authors": "Liu et al.",
+   "paper_id": "2402.01881",
+   "url": "https://arxiv.org/abs/2402.01881",
+   "finding": "An LLM agent that iterates on past trials matched and often surpassed the best human trials on 12 machine-learning tasks."
+  },
+  {
+   "id": "L15",
+   "title": "Auto Researching, not hyperparameter tuning: Convergence Analysis of 10,000 Experiments",
+   "authors": "Li",
+   "paper_id": "2603.15916",
+   "url": "https://arxiv.org/abs/2603.15916",
+   "finding": "In agent-run experiments on another task, architecture explained 94% of performance variance and tuning within an architecture 6%; the agent beat random search at 50 trials."
+  },
+  {
+   "id": "L16",
+   "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+   "authors": "Ong et al.",
+   "paper_id": "2406.18665",
+   "url": "https://arxiv.org/abs/2406.18665",
+   "finding": "Routing between a strong and a weak LLM cut cost by more than two times in some cases without losing response quality."
+  }
+ ]
+}
