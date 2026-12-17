@@ -2,7 +2,7 @@
 
 Microscopy Hackathon 3, Challenge 1.21 (Agent-Guided Model Design and Optimization for Phase Segmentation in Multiphase Steels).
 
-**Team:** Miguel Baeza Sánchez, Carmen Vidal Amorós, Jesús Ortiz Perona, José Francisco Cánovas Cerezo, Luís Álvarez Mira, Jorge Reig Calatayud (University of Alicante)
+**Team:** Miguel Baeza Sánchez, Carmen Vidal Amorós, Jesús Ortiz Perona, José Francisco Cánovas Cerezo, Luis Álvarez Mira, Jorge Reig Calatayud (University of Alicante)
 
 **Answer:** on seven test images, our six-person team and both agents reached the same level, and all beat the baseline. Routing tasks to cheaper LLMs cut the agent cost by 47%. Two separate labels of the same steel area agree with each other at only 0.832 mean IoU, so label quality now matters more than the network.
 
@@ -86,6 +86,4 @@ Medghalchi et al., Zenodo [10.5281/zenodo.11224127](https://zenodo.org/records/1
 - The martensite fraction is a two-dimensional area fraction from one dataset and does not show generalisation to other steels.
 - B1 depends on our team's experience.
 
-## AI use
-
-The code and documentation were written with Claude. The agent arms call Claude models at run time.
+Developed with assistance from Claude (Anthropic)
